@@ -1,1 +1,53 @@
-{"checkpoint_ops_140":9402400000,"date":"2026-12-01","extra_workers":{"c-scan":{"keys_checked":645056000000,"slices_completed":129012,"status":"running"}},"hunt":"Bitcoin Puzzle Hunt","note":"Audited totals from the hunt's saved progress. A solve is announced only as SOLVED - puzzle #, date, ops searched. This file never contains a private key.","puzzles":{"140":{"kangaroo_ops":9402400000,"ops_searched":9402404000,"sequential_keys_checked":4000,"status":"unsolved"},"145":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"},"150":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"},"155":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"},"160":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"}},"targets":["140","145","150","155","160"],"updated_utc":"2026-12-01T02:52:53Z"}
+{
+  "checkpoint_ops_140": 9839300000,
+  "date": "2026-12-02",
+  "extra_workers": {
+    "c-scan": {
+      "keys_checked": 671396000000,
+      "slices_completed": 134280,
+      "status": "running"
+    }
+  },
+  "hunt": "Bitcoin Puzzle Hunt",
+  "note": "Audited totals from the hunt's saved progress. A solve is announced only as SOLVED - puzzle #, date, ops searched. This file never contains a private key.",
+  "puzzles": {
+    "140": {
+      "kangaroo_ops": 9839200000,
+      "ops_searched": 9839204000,
+      "sequential_keys_checked": 4000,
+      "status": "unsolved"
+    },
+    "145": {
+      "kangaroo_ops": 0,
+      "ops_searched": 0,
+      "sequential_keys_checked": 0,
+      "status": "unsolved"
+    },
+    "150": {
+      "kangaroo_ops": 0,
+      "ops_searched": 0,
+      "sequential_keys_checked": 0,
+      "status": "unsolved"
+    },
+    "155": {
+      "kangaroo_ops": 0,
+      "ops_searched": 0,
+      "sequential_keys_checked": 0,
+      "status": "unsolved"
+    },
+    "160": {
+      "kangaroo_ops": 0,
+      "ops_searched": 0,
+      "sequential_keys_checked": 0,
+      "status": "unsolved"
+    }
+  },
+  "targets": [
+    "140",
+    "145",
+    "150",
+    "155",
+    "160"
+  ],
+  "updated_utc": "2026-12-02T02:29:25Z"
+}
