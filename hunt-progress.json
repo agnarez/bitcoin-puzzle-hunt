@@ -1,1 +1,53 @@
-{"checkpoint_ops_140":11313100000,"date":"2026-12-05","extra_workers":{"c-scan":{"keys_checked":750961000000,"slices_completed":150193,"status":"running"}},"hunt":"Bitcoin Puzzle Hunt","note":"Audited totals from the hunt's saved progress. A solve is announced only as SOLVED - puzzle #, date, ops searched. This file never contains a private key.","puzzles":{"140":{"kangaroo_ops":11313000000,"ops_searched":11313004000,"sequential_keys_checked":4000,"status":"unsolved"},"145":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"},"150":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"},"155":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"},"160":{"kangaroo_ops":0,"ops_searched":0,"sequential_keys_checked":0,"status":"unsolved"}},"targets":["140","145","150","155","160"],"updated_utc":"2026-12-05T02:30:00Z"}
+{
+ "checkpoint_ops_140": 11320800000,
+ "date": "2026-12-05",
+ "extra_workers": {
+  "c-scan": {
+   "keys_checked": 751371000000,
+   "slices_completed": 150275,
+   "status": "running"
+  }
+ },
+ "hunt": "Bitcoin Puzzle Hunt",
+ "note": "Audited totals from the hunt's saved progress. A solve is announced only as SOLVED - puzzle #, date, ops searched. This file never contains a private key.",
+ "puzzles": {
+  "140": {
+   "kangaroo_ops": 11320600000,
+   "ops_searched": 11320604000,
+   "sequential_keys_checked": 4000,
+   "status": "unsolved"
+  },
+  "145": {
+   "kangaroo_ops": 0,
+   "ops_searched": 0,
+   "sequential_keys_checked": 0,
+   "status": "unsolved"
+  },
+  "150": {
+   "kangaroo_ops": 0,
+   "ops_searched": 0,
+   "sequential_keys_checked": 0,
+   "status": "unsolved"
+  },
+  "155": {
+   "kangaroo_ops": 0,
+   "ops_searched": 0,
+   "sequential_keys_checked": 0,
+   "status": "unsolved"
+  },
+  "160": {
+   "kangaroo_ops": 0,
+   "ops_searched": 0,
+   "sequential_keys_checked": 0,
+   "status": "unsolved"
+  }
+ },
+ "targets": [
+  "140",
+  "145",
+  "150",
+  "155",
+  "160"
+ ],
+ "updated_utc": "2026-12-05T02:50:47Z"
+}
