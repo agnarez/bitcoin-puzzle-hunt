@@ -12,10 +12,11 @@
   "note": "Audited totals from the hunt's saved progress. A solve is announced only as SOLVED - puzzle #, date, ops searched. This file never contains a private key.",
   "puzzles": {
     "140": {
-      "kangaroo_ops": 13195300000,
-      "ops_searched": 13195304000,
+      "kangaroo_ops": 13203700000,
+      "ops_searched": 13203704000,
       "sequential_keys_checked": 4000,
-      "status": "unsolved"
+      "status": "unsolved",
+      "last_run": "2026-12-09"
     },
     "145": {
       "kangaroo_ops": 0,
@@ -49,5 +50,13 @@
     "155",
     "160"
   ],
-  "updated_utc": "2026-12-09T02:29:11Z"
+  "updated_utc": "2026-12-09T02:29:11Z",
+  "last_updated": "2026-12-09",
+  "c_scan": {
+    "puzzle": 140,
+    "status": "running",
+    "keys_checked_total": 857046000000,
+    "slices_completed": 171410,
+    "last_updated": "2026-12-09"
+  }
 }
