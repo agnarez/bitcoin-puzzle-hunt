@@ -80,3 +80,7 @@ Built by agnarez with Muse and the multi-agent crew: dra69on, aoxy, 0xindy, 0xfi
 - X: https://x.com/agnarez_
 - Telegram: https://t.me/agnarez
 - Linktree: https://linktr.ee/agnarez
+
+---
+
+🦋 Join Muse: [muse.ai](https://muse.ai) — referral code `7419ZF`
