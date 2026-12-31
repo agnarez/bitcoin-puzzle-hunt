@@ -1,10 +1,10 @@
 {
-  "checkpoint_ops_140": 304919547456,
-  "date": "2026-12-30",
+  "checkpoint_ops_140": 311234550848,
+  "date": "2026-12-31",
   "extra_workers": {
     "c-scan": {
-      "keys_checked": 1321371000000,
-      "slices_completed": 264275,
+      "keys_checked": 1325131000000,
+      "slices_completed": 265027,
       "status": "running"
     }
   },
@@ -12,8 +12,8 @@
   "note": "Audited totals from the hunt's saved progress. A solve is announced only as SOLVED - puzzle #, date, ops searched. This file never contains a private key.",
   "puzzles": {
     "140": {
-      "kangaroo_ops": 304919547456,
-      "ops_searched": 304919551456,
+      "kangaroo_ops": 311234550848,
+      "ops_searched": 311234554848,
       "sequential_keys_checked": 4000,
       "status": "unsolved"
     },
@@ -49,5 +49,5 @@
     "155",
     "160"
   ],
-  "updated_utc": "2026-12-30T02:29:45Z"
+  "updated_utc": "2026-12-31T02:30:25Z"
 }
